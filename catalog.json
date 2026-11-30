@@ -566,6 +566,14 @@
       "category": "心灵与中文文学",
       "description": "以湘西小城的生活与情感展开的小说。",
       "recommendation": "与《湘行散记》对照阅读。"
+    },
+    {
+      "id": "wk003",
+      "title": "中国大历史",
+      "author": "黄仁宇",
+      "category": "历史 · 中国",
+      "description": "以宏观视角梳理中国历史的结构与演变。",
+      "recommendation": "与《万历十五年》的微观切口比较。"
     }
   ]
 }
