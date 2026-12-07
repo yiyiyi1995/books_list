@@ -574,6 +574,14 @@
       "category": "历史 · 中国",
       "description": "以宏观视角梳理中国历史的结构与演变。",
       "recommendation": "与《万历十五年》的微观切口比较。"
+    },
+    {
+      "id": "wk004",
+      "title": "乡土中国",
+      "author": "费孝通",
+      "category": "社会 · 思想 · 自我",
+      "description": "从社会学概念理解中国乡土社会。",
+      "recommendation": "结合具体生活经验理解差序格局。"
     }
   ]
 }
